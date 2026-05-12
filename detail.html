@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Informatics Journey | Firdah Syari</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			background-color: white;
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #200b39; /* Samakan dengan gradasi footer agar nyambung */
+			font-family: 'Inknut Antiqua', serif; /* Pakai font andalanmu */
+			font-size: 13px;
+			letter-spacing: 1px;
+			color: rgb(255, 255, 255)
+		}
+		
+		.breadcrumb a {
+			color: rgb(255, 255, 255);
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 50pt;
+			font-family: 'Inknut Antiqua', serif;;
+			transform: translate(-50%, -50%);
+			color: rgb(73, 24, 117);
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+		.card {
+			background: linear-gradient(135deg, #ffffffb9 50px, #2b0252f7 100%);
+			border: 1px solid #e7c7a5;
+			padding: 30px;
+			width: 280px;
+			border-radius: 15px;
+			transition: 0.4s;
+			text-align: left;
+			box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+		}
+
+		.card:hover {
+			transform: translateY(-10px);
+			background: #3b2a52; 
+			color: white;
+		}
+
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/frdahsyri?igsh=MWpsbndlem1jeHFvbg==" target="_blank">instagram</a></li>
+			<li><a href="https://wa.me/082350405342">Contact via WA</a>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/firdah.jpg" class="full-width-image" alt="Cosmetics Branding Project">
+			<h1 class="project-title">The Informatics Journey:<br>More Than Just Coding</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Mahasiswa Informatika
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>The Collective Journey</h2>
+						<p>Informatics is never a solo game. Di ruangan ini, saya menemukan lebih dari sekadar teman sekelas—saya menemukan <b>hidup</b>. 
+							Bersama mereka, layar hitam yang penuh <i>error</i> terasa lebih ringan. We are a collective of dreamers, 
+                    		learning to code our future together, one semicolon at a time.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+			
+			<section class="project" style="background: linear-gradient(to right, #481c65, #200b39); padding: 50px 0;">
+				<div class="container">
+					<h2 style="text-align: center; margin-bottom: 40px; color: #ffffff; font-family: 'Inknut Antiqua', serif; font-weight: 700;">Life at Campus</h2>
+
+					<div class="grid-container">
+						<div class="grid-container">
+							<div class="card">
+								<div class="card-number">01</div>
+								<h3>Zero to One</h3>
+								<p>Membangun fondasi logika dari nol tanpa latar belakang IT. Membuktikan bahwa niat bisa mengalahkan keterbatasan basic.</p>
+							</div>
+							<div class="card">
+								<div class="card-number">02</div>
+								<h3>Informatics A</h3>
+								<p>Menghabiskan waktu bersama teman seangkatan memberikan sudut pandang baru bahwa lingkungan yang suportif sangat membantu dalam menghadapi tekanan perkuliahan. Pertemanan di sini bukan sekadar rekan belajar, tapi teman diskusi yang membuat masa kuliah jadi lebih hidup.</p>
+							</div>
+							<div class="card">
+								<div class="card-number">03</div>
+								<h3>Himatif</h3>
+								<p>Berproses di Himpunan membantu saya memperluas relasi dan melatih cara berinteraksi dengan banyak orang. Bagi saya, organisasi adalah tempat terbaik untuk mempraktikkan cara berkoordinasi dan bertanggung jawab dalam sebuah tim.</p>
+							</div>
+						</div>
+					</div>
+				</section>
+				
+				<section class="project">
+					<div class="container">
+						<h2 style="text-align: center; margin-bottom: 40px; color: #000000; font-family: 'Inknut Antiqua', serif; font-weight: 700;">Pencapaian di Himpunan</h2>
+						<div class="grid-container">
+							<div class="grid-container">
+								<div class="card">
+									<div class="card-number">01</div>
+									<h3>Moderator</h3>
+									<p>Pada Kegiatan Study Club saya dipilih menjadi moderator untuk pertama kalinya. Kegiatan ini melatih saya untuk tidak lagi malu berbicara didepan banyak orang.</p>
+								</div>
+								<div class="card">
+									<div class="card-number">02</div>
+									<h3>MC Techstart</h3>
+									<p>Ini merupakan pencapaian yang sangat berharga, menjadi mc pada kegiatan formal membuat saya merasa tertantang untuk bisa tampil pada kegiatan-kegiatan berikutnya.</p>
+								</div>
+								<div class="card">
+									<div class="card-number">03</div>
+									<h3>Sekretaris Panitia (sekpat) TMO</h3>
+									<p>Dipercaya menjadi OC kegiatan membuat saya belajar bahwa sesuatu yang awalnya ditakuti akan berjalan dengan lancar jikalau kerja sama timnya bagus. Dan pada kegiatan ini berjalan sukses sehingga saya merasa bersyukur bisa berkontribusi besar di sini.</p>
+								</div>
+							</div>
+						</div>
+					</section>
+					
+					<section class="project blue" style="background: linear-gradient(to right, #481c65, #200b39); padding: 50px 0;">
+						<div class="container">
+							<div class="row">
+								<div class="col-sm">
+									<h2 style="margin-bottom: 40px; color: #ffffff; font-family: 'Inknut Antiqua', serif; font-weight: 700;">Defining the Path</h2>
+									<p>Memutuskan untuk terjun ke dunia <b>Informatika</b> awalnya membawa keraguan besar bagi saya. Muncul kekhawatiran apakah saya mampu beradaptasi dengan ritme logika yang ada, atau apakah saya bisa menemukan lingkungan diskusi yang tepat untuk berkembang. Dunia pemrograman terasa asing, dan prospek berjuang sendirian sempat menjadi beban pikiran.
+									</p>
+									
+									<p>Namun, seiring berjalannya proses, perspektif saya berubah. Saya menyadari bahwa <b>Informatika</b> tidak hanya menuntut kemampuan individu, tetapi juga kekuatan kolaborasi. Di sinilah saya dipertemukan dengan manusia-manusia yang awalnya asing, masing-masing membawa pandangan yang berbeda-beda. Ternyata, justru dari isi kepala yang tidak sama itulah, saya menemukan cara baru untuk melihat masalah dan menyadari bahwa perjalanan ini jadi jauh lebih hidup saat dijalani bersama mereka.
+									</p>
+								</div>
+							</div>
+						</div>
+					</section>
+					
+					<section class="project">
+						<div class="container">
+							<div class="row">
+								<div class="col-sm">
+									<h2>History</h2>
+									<div class="project-slider">
+										<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+										<input type="radio" name="slider" id="slide2" class="slider-toggle">
+										<input type="radio" name="slider" id="slide3" class="slider-toggle">
+										
+										<div class="slider-container">
+											<div class="slider-slide">
+												<img src="./img/ifA.jpg" alt="Class Informatika A">
+											</div>
+											<div class="slider-slide">
+												<img src="./img/us.jpg" alt="Himpunan Mahasiswa Informatika">
+											</div>
+											<div class="slider-slide">
+												<img src="./img/informatika.jpg" alt="Himatif">
+											</div>
+										</div>
+										
+										<div class="slider-controls">
+											<label for="slide1" class="slider-dot"></label>
+											<label for="slide2" class="slider-dot"></label>
+											<label for="slide3" class="slider-dot"></label>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+				
+				</div>
+				<footer id="contact" style="background: linear-gradient(to right, #481c65, #200b39);color: #fff; text-align: center; padding: 100px 20px;">
+					<h2 style="font-family: 'Inknut Antiqua', serif; font-size: clamp(24px, 5vw, 36px); line-height: 1.3; color: #ffffff; margin-bottom: 20px;">
+						Interested in<br>learning more?
+    				</h2>
+					
+					<div style="margin-bottom: 50px;">
+						<a href="mailto:firdasari616373@gmail.com" style="font-family: 'Inknut Antiqua', serif; font-size: clamp(18px, 4vw, 28px); color: #ffffff; text-decoration: none; border-bottom: 2px solid #ffffff; padding-bottom: 5px; display: inline-block;">
+							email-me(firdahsyari)⋆. 𐙚 ˚
+        				</a>
+    				</div>
+					
+					<p>Hubungi saya jika ingin lebih tahu tentang informatika</p>
+					<p style="font-size: 13px; color: #cccccc; letter-spacing: 1px;">
+						designed & developed by <b>Firdah Syari✌︎㋡</b>
+    				</p>
+				</footer>
+
+	

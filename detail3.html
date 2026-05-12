@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Visual Storytelling</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #1d7474;
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 14px;
+			color: rgb(0, 0, 0);
+		}
+		.breadcrumb a {
+			color: rgb(6, 6, 6);
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			font-family: 'Inknut Antiqua', serif;;
+			transform: translate(-50%, -50%);
+			color: rgb(0, 0, 0);
+			text-align: center;
+			text-shadow: 2px 2px 4px rgb(255, 255, 255);
+			
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+		.card {
+			background: linear-gradient(to right, #171717, #69ece9);
+			border: 1px solid #e7c7a5;
+			padding: 30px;
+			width: 280px;
+			border-radius: 15px;
+			transition: 0.4s;
+			text-align: left;
+			box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+		}
+
+		.card:hover {
+			transform: translateY(-10px);
+			background: #59a4ba; 
+			color: white;
+		}
+
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/frdahsyri?igsh=MWpsbndlem1jeHFvbg==" target="_blank">instagram</a></li>
+			<li><a href="https://wa.me/082350405342">Contact via WA</a>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/canva.jpg" class="full-width-image" alt="Lpm Qalamun">
+			<h1 class="project-title">Visual Storytelling:<br>Beyond the Canva</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Visual Storytelling
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>The Art of Visual Communication</h2>
+						<p>Perjalanan saya di dunia desain grafis dimulai dari rasa penasaran yang besar. Tanpa latar belakang pendidikan formal di bidang seni, saya memilih jalur <b>otodidak</b>. Berbekal platform <b>Canva</b> dan rasa ingin tahu yang tak pernah usai, saya mulai menjelajahi dunia visual dari nol. Saya belajar memahami teori warna, tata letak, dan tipografi melalui ribuan percobaan, tutorial, dan analisis karya desainer lain.
+						</p>
+				</div>
+			</div>
+		</section>
+		
+		<section class="project" style="background: linear-gradient(to right, #171717, #69ece9); padding: 50px 0; width: 100%; margin: 0; position: relative; left: 0; right: 0;">
+			<div class="container">
+				<h2 style="text-align: center; margin-bottom: 40px; color: #ffffff; font-family: 'Inknut Antiqua', serif;">
+					My Design Portfolios
+				</h2>
+				
+				<div class="grid-container">
+					<div class="card">
+						<img src="./img/desain-poster1.jpg" class="card-image" alt="Design 1">
+						<div class="card-content">
+							<div class="card-number"></div>
+                    		<h3 style="color: #f0f0f0;">Ini merupakan desain pertama yang saya buat</h3>
+                    		<p style="color: #ffffff;">Setelah membuat desain ini, saya jadi punya keinginan untuk lebih tahu lagi tentang desain grafis.</p>
+                		</div>
+           			</div>
+					
+					<div class="card">
+						<img src="./img/desain-poster2.jpg" class="card-image" alt="Design 2">
+						<div class="card-content">
+							<div class="card-number"></div>
+                    		<h3 style="color: #ffffff;">Desain ucapan hari kartini</h3>
+                    		<p style="color: #ffffff;">Saya dipercayakan untuk membuat desain ini, dengan rasa semangat saya membuatnya dan merasa bangga akhirnya editan yang saya buat bisa ditampilkan dan dipost oleh banyak orang.</p>
+                		</div>
+            		</div>
+					
+					<div class="card">
+						<img src="./img/desain-poster3.jpg" class="card-image" alt="Design 3">
+						<div class="card-content">
+							<div class="card-number"></div>
+                    		<h3 style="color: #ffffff;">Desain yang kesekian kalinya</h3>
+                    		<p style="color: #ffffff;">Kadang diwaktu luang saya mendesain untuk menyibukkan diri, dan saya bangga terhadap desain-desain yang sudah saya buat selama ini.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		
+		<section class="project" style="background: #ffffff; padding: 100px 0 20px 0; color: #000000; margin-bottom: 0;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2 style="margin-bottom: 40px; color: #000000; font-family: 'Inknut Antiqua', serif; font-weight: 700;">The Infinite Canvas</h2>
+						<p>Bagi saya, setiap ruang kosong adalah sebuah kemungkinan. Melalui <b>Canva</b>, saya mengawali langkah untuk memahami bagaimana warna mampu berbicara dan bagaimana tata letak dapat menuntun rasa. Proses otodidak ini bukan sekadar tentang kemahiran teknis, melainkan tentang mengasah kepekaan terhadap harmoni dan keseimbangan dalam menyampaikan sebuah pesan visual.
+						</p>
+
+						<p>Namun, perjalanan ini tidak akan terhenti pada satu titik koordinat saja. Seiring berkembangnya waktu, saya menyadari bahwa kreativitas membutuhkan ruang yang lebih luas dan alat yang lebih presisi. Dunia desain adalah samudera yang luas, dan saya sedang bersiap untuk melangkah lebih jauh—mempelajari perangkat desain profesional lainnya guna mencapai standar estetika yang lebih tinggi. Bagi saya, desain adalah perjalanan tanpa akhir untuk menerjemahkan imajinasi ke dalam realitas digital yang abadi.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+		
+		<footer id="contact" style="background: #156d66; color: #fff; text-align: center; padding: 100px 0; width: 100%; margin: 0; position: relative; left: 0; right: 0;">
+			<h2 style="font-family: 'Inknut Antiqua', serif; font-size: clamp(24px, 5vw, 36px); line-height: 1.3; color: #ffffff; margin-bottom: 20px;">
+				Interested in<br>learning more?
+    		</h2>
+			
+			<div style="margin-bottom: 50px;">
+				<a href="mailto:firdasari616373@gmail.com" style="font-family: 'Inknut Antiqua', serif; font-size: clamp(18px, 4vw, 28px); color: #ffffff; text-decoration: none; border-bottom: 2px solid #ffffff; padding-bottom: 5px; display: inline-block;">
+					email-me(firdahsyari)⋆. 𐙚 ˚
+				</a>
+			</div>
+			
+			<p style="font-size: 13px; color: #cccccc; letter-spacing: 1px;">
+				designed & developed by <b>Firdah Syari✌︎㋡</b>
+			</p>
+		</footer>

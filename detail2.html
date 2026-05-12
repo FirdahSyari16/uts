@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>LPM Qalamun</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #610404;
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 14px;
+			color: rgb(255, 255, 255);
+		}
+		.breadcrumb a {
+			color: rgb(255, 255, 255);
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			font-family: 'Inknut Antiqua', serif;;
+			transform: translate(-50%, -50%);
+			color: rgb(126, 5, 5);
+			text-align: center;
+			text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.5);
+			
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+		.card {
+			background: linear-gradient(135deg, #ffffffb9 50px, #630606f7 100%);
+			border: 1px solid #e7c7a5;
+			padding: 30px;
+			width: 280px;
+			border-radius: 15px;
+			transition: 0.4s;
+			text-align: left;
+			box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+		}
+
+		.card:hover {
+			transform: translateY(-10px);
+			background: #522a2a;
+			color: white;
+		}
+
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/frdahsyri?igsh=MWpsbndlem1jeHFvbg==" target="_blank">instagram</a></li>
+			<li><a href="https://wa.me/082350405342">Contact via WA</a>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/lpm.jpg" class="full-width-image" alt="Lpm Qalamun">
+			<h1 class="project-title">The Journalistic Path:<br>LPM Qalamun</h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Lembaga Pers Mahasiswa (LPM) Qalamun
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>The Guardian of Truth</h2>
+						<p>Bagi saya <b>Pers</b> bukan sekadar media penyampai berita, melainkan sebuah tanggung jawab moral untuk menjaga kejujuran informasi di tengah arus opini. Di dalamnya, saya belajar bahwa setiap fakta harus divalidasi dan setiap narasi harus dibangun di atas dasar kebenaran yang objektif. Menjadi bagian dari dunia pers berarti melatih diri untuk berpikir kritis, berani bersuara secara independen, dan memahami bahwa sebuah tulisan memiliki kekuatan besar untuk membentuk persepsi publik. Perjalanan ini adalah tentang integritas, memastikan bahwa apa yang tersampaikan adalah suara yang jujur dan dapat dipertanggungjawabkan.
+						</p>
+					</div>
+				</div>
+			</section>
+			
+			<section class="project" style="background: linear-gradient(to right, #651c1c, #390b0b); padding: 50px 0;">
+				<div class="container">
+					<h2 style="text-align: center; margin-bottom: 40px; color: #ffffff; font-family: 'Inknut Antiqua', serif; font-weight: 700;">Published Works</h2>
+					<div class="grid-container">
+						<div class="card">
+							<div class="card-number">01</div>
+							<h3>Puisi "Aku"</h3>
+							<p>Menceritakan bagaimana mulai bisa memahami diri sendiri, dikala banyaknya perubahan yang telah terjadi.</p>
+							<a href="https://lpmqalamun.com/2024/12/02/aku/" target="_blank" class="read-more">Baca Selengkapnya →</a>
+						</div>
+						<div class="card">
+							<div class="card-number">02</div>
+							<h3>Cerpen "Luruh Tumbuh Pulang Perlahan"</h3>
+                			<p>Sebuah cerpen bertema tumbuh dimanapun berada dan pulang perlahan ketika semuanya sudah lebih membaik.</p>
+                			<a href="//lpmqalamun.com/2025/12/16/luruh-tumbuh-pulang-perlahan/" target="_blank" class="read-more">Baca Selengkapnya →</a>
+            			</div>
+						<div class="card">
+                			<div class="card-number">03</div>
+                			<h3>Puisi "Ruang Antara"</h3>
+                			<p>Ditulis sebagai refleksi diri mengenai perjalanan yang sudah dihadapi hingga memilih untuk tetap bertahan.</p>
+                			<a href="https://lpmqalamun.com/2025/09/26/ruang-antara/" target="_blank" class="read-more">Baca Selengkapnya →</a>
+						</div>
+					</div>
+				</div>
+			</section>
+			
+			<section class="project">
+				<div class="container">
+					<h2 style="text-align: center; margin-bottom: 40px;">My Journey in LPM</h2>
+					<div class="grid-container">
+						<div class="card">
+							<div class="card-number">Wartawan Magang</div>
+                			<p>Langkah awal dalam mengenal apa itu dunia jurnalistik. Ini merupakan awal dimana kami harus mencari isu, mewawancarai narasumber, serta menyusun berita.</p>
+            			</div>
+						<div class="card">
+							<div class="card-number">Wartawan</div>
+                			<p>Mulai rutin mempublikasikan karya berita dan aktif dalam pelaporan langsung (live report) di lapangan. Transisi ini membawa tanggung jawab yang lebih besar dalam menjaga akurasi informasi serta kecepatan dalam menyampaikan berita kepada publik.</p>
+            			</div>
+						<div class="card">
+                			<div class="card-number">Pengurus Redaksional</div>
+                			<p>Menjadi seorang pengurus redaksional membawa tanggung jawab yang jauh lebih besar. Ini adalah tantangan untuk menyeimbangkan idealisme jurnalistik dengan manajemen organisasi, demi memastikan keberlangsungan dan kemajuan LPM Qalamun di masa depan.</p>
+            			</div>
+        			</div>
+				</div>
+			</section>
+
+			<section class="project blue" style="background: linear-gradient(to right, #651c1c, #390b0b); padding: 50px 0;">
+				<div class="container">
+					<div class="row">
+						<div class="col-sm">
+							<h2 style="margin-bottom: 40px; color: #ffffff; font-family: 'Inknut Antiqua', serif; font-weight: 700;">Jejak Berproses</h2>
+							<p>Berada di dalam lingkaran <b>LPM Qalamun</b> selama lebih dari setahun telah mengubah cara saya memandang sebuah informasi. Jika dulu saya hanya melihat berita sebagai sekumpulan fakta, kini saya memahaminya sebagai amanah yang harus dijaga integritasnya. Proses ini menempa ketajaman insting saya dalam menangkap isu di lapangan, sekaligus melatih kesabaran dalam merangkai kata agar tetap objektif namun tetap memiliki 'nyawa' bagi pembacanya.
+							</p>
+							
+							<p>Pengalaman ini juga menjadi sekolah kepemimpinan yang nyata bagi saya. Saya belajar bahwa keberhasilan sebuah produk jurnalistik bukanlah hasil kerja individu, melainkan buah dari sinergi, diskusi panjang di ruang redaksi, dan keberanian untuk saling mengoreksi demi kualitas karya yang sempurna. Lebih dari sekadar portofolio, perjalanan ini adalah investasi mental yang membentuk saya menjadi pribadi yang lebih kritis, disiplin, dan senantiasa menghargai setiap proses di balik layar sebuah publikasi.
+							</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="project">
+				<div class="container">
+					<div class="row">
+						<div class="col-sm">
+							<h2>History</h2>
+							<div class="project-slider">
+								<input type="radio" name="slider" id="slide1" class="slider-toggle" checked>
+								<input type="radio" name="slider" id="slide2" class="slider-toggle">
+								<input type="radio" name="slider" id="slide3" class="slider-toggle">
+								
+								<div class="slider-container">
+									<div class="slider-slide">
+										<img src="./img/qalamun.jpg" alt="Pjtl 2026">
+								</div>
+									<div class="slider-slide">
+										<img src="./img/tumbuh.jpg" alt="Maroon Hitam ku">
+								</div>
+									<div class="slider-slide">
+										<img src="./img/diklat.jpg" alt="Diklat 2026">
+									</div>
+								</div>
+								
+								<div class="slider-controls">
+									<label for="slide1" class="slider-dot"></label>
+									<label for="slide2" class="slider-dot"></label>
+									<label for="slide3" class="slider-dot"></label>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+		</div>
+		
+		<footer id="contact" style="background:#630606f7 100%; text-align: center; padding: 100px 20px;">
+			<h2 style="font-family: 'Inknut Antiqua', serif; font-size: clamp(24px, 5vw, 36px); line-height: 1.3; color: #ffffff; margin-bottom: 20px;">
+				Interested in<br>learning more?
+    		</h2>
+			
+			<div style="margin-bottom: 50px;">
+				<a href="mailto:firdasari616373@gmail.com" style="font-family: 'Inknut Antiqua', serif; font-size: clamp(18px, 4vw, 28px); color: #ffffff; text-decoration: none; border-bottom: 2px solid #ffffff; padding-bottom: 5px; display: inline-block;">
+					email-me(firdahsyari)⋆. 𐙚 ˚
+				</a>
+			</div>
+			<p>Hubungi saya jika ingin lebih tahu tentang LPM Qalamun</p>
+			<p style="font-size: 13px; color: #cccccc; letter-spacing: 1px;">
+				designed & developed by <b>Firdah Syari✌︎㋡</b>
+			</p>
+		</footer>

@@ -1,0 +1,295 @@
+body{
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body, ul{
+	margin: 0;
+	padding:0;
+}
+
+h1,h2, .skill-list {
+	font-family: 'Times New Roman', Times, serif
+
+}
+
+img{
+	/*this limit width image*/
+	max-width: 100%;
+}
+nav{
+	background-color: #000000;
+	position: fixed;
+	z-index: 1;
+	width: 100%;
+}
+header{
+	top:70px;
+	position: relative;
+	margin-bottom:  220px;
+	background-image: url('../img/background.jpeg');
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position-y: -140px; 
+
+    /* Gradasi halus dari kiri ke kanan */
+    background: linear-gradient(135deg, #ffffffb9 50px, #633606f7 100%);
+    padding-top: 100px;
+    padding-bottom: 100px;
+    position: relative;
+    overflow: hidden;
+
+}
+
+nav ul li{
+	display: inline-block;
+	margin: 0 15px;
+	padding:0;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-size: 11px;
+	color: rgb(247, 221, 221);
+	font-family: 'Times New Roman', Times, serif
+}
+
+nav ul{
+	margin: 0 auto;
+	text-align: center;
+	padding: 30px;
+
+}
+
+/* Cari bagian ini di style.css */
+h1 {
+    font-size: 50px; /* Ubah dari 100px ke 50px atau sesuai selera */
+    line-height: 130%;
+    margin-bottom: 20px;
+	 /* Tambahkan sedikit jarak bawah agar tidak mepet */
+}
+
+h2{
+	font-size: 30px;
+	line-height: 130%;
+}
+
+h1, h2{
+	font-weight: normal;
+}
+
+p{
+	line-height: 150%;
+}
+
+ul li{
+	list-style: none;
+	margin: 10px 0;
+}
+
+.button{
+	border: 2px solid rgb(255, 255, 255);
+	font-size: 15px;
+	border-radius: 15px;
+	text-decoration: none;
+	color: rgb(255, 254, 254);
+	padding: 10px 20px;
+	margin-top:4px;
+	display: inline-block;
+	transition: background 0.5s ease-in-out;
+	background: linear-gradient(135deg, #000000b9 50px, #e7c7a5f7 100%);
+}
+.button:hover{
+	background:black;
+	color: white; 
+
+}
+
+figcaption{
+	font-size: 10px;
+	margin-top: 10px;
+}
+
+.intro-img{
+	box-shadow: 1px 2px 30px rgba(0,0,0,0.2);
+	margin-top: 30px;
+
+}
+
+.skill-list {
+	text-align: center;
+	font-size: 50px;
+	line-height: 150%;
+	margin-bottom:130px;
+}
+.project{
+	margin: 5px; 
+	padding: 50px;
+}
+
+.blue{
+	background-color: #391c02b9;
+	color: white;
+	background: linear-gradient(135deg, #000000b9 50px, #000000f7 100%);
+}
+
+.project .button{
+	margin-top: 10px;
+}
+footer{
+	text-align: center;
+	margin:100px;
+
+}
+footer h2{
+	font-size: 50px;
+	margin-bottom:100px; 
+
+}
+.right-alignment{
+	text-align: right;
+}
+
+li.empty{
+	width: 90px;
+	border-top: 1px solid black;
+	top:-5px;
+	position: relative; 
+}
+
+nav li a{
+	text-decoration: none;
+	color: rgb(232, 223, 223);
+}
+nav li a:hover{
+	text-decoration: underline;
+}
+
+.project:not(.blue) .button {
+    border: 2px solid rgb(255, 255, 255);
+	font-size: 15px;
+	border-radius: 15px;
+	text-decoration: none;
+	color: rgb(255, 254, 254);
+	padding: 10px 20px;
+	margin-top:4px;
+	display: inline-block;
+	transition: background 0.5s ease-in-out;
+	background: linear-gradient(135deg, #000000b9 50px, #e7c7a5f7 100%);
+}
+
+.project:not(.blue) .button:hover {
+    background-color: #523d2a;
+    color: white;
+}
+
+header {
+    background-color: #fdfaf7; /* Warna krem sangat muda agar foto terlihat menonjol */
+    padding-bottom: 100px;
+    top: 70px;
+}
+
+.intro-img {
+    border-radius: 500px; /* Sudut melengkung agar lebih modern */
+    box-shadow: 20px 20px 60px #100101, -20px -20px 60px #652727; /* Efek soft shadow */
+    border: 2px solid rgba(231, 231, 229, 0.708); /* Seperti frame foto fisik */
+}
+
+.hero-text {
+    font-family: 'Inknut Antiqua', serif;
+    font-size: 70px; /* Tidak terlalu raksasa, tapi tetap menonjol */
+    letter-spacing: -2px; /* Membuat huruf agak rapat agar terlihat modern */
+}
+
+.greeting {
+    color: #621f1f; /* Warna cokelat nav kamu */
+    font-weight: 700;
+    font-size: 40px;
+	text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.05);
+    display: block; /* Agar "Hi, Guys" berada di baris sendiri di atas nama */
+    margin-bottom: -10px;
+}
+
+.name {
+    color: #010000;
+    font-weight: 700;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.05); /* Sedikit bayangan halus agar teks 'hidup' */
+}
+
+.left-hero-content {
+    background: rgba(255, 255, 255, 0.3); /* Putih transparan */
+    backdrop-filter: blur(5px); /* Efek blur kaca */
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* Style untuk Layout Grid Baru */
+.journey-grid {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.title-section {
+    font-family: 'Inknut Antiqua', serif;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.grid-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; /* Biar kalau di HP dia turun ke bawah */
+}
+
+.card-number {
+    font-size: 40px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 15px;
+    opacity: 1.5;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Warna teks perkenalan (sebelumnya putih) */
+.intro-text {
+    color: #000000 !important; /* Ganti dengan kode warna yang kamu suka */
+    margin-bottom: 30px;
+}
+
+.work-item {
+    margin-bottom: 25px;
+}
+
+/* Warna Judul Link */
+.work-link {
+    color: #5c1818; /* Tetap putih untuk judul agar kontras */
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+/* Warna Teks Penjelasan (Ganti warna putih di sini) */
+.work-description {
+    color: #010101; /* Warna abu-abu terang agar mata tidak sakit */
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+/* Mengatur agar semua teks di dalam form dan profil berwarna putih/terang */
+.project.blue p, 
+.project.blue label, 
+.project.blue b {
+    color: #ffffff; /* Ubah ke putih */
+}
+
+/* Jika ingin menggunakan warna krem agar lebih estetik */
+.intro-text p {
+    color: #f5f5dc; 
+}

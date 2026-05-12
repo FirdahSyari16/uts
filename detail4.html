@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Visual Storytelling</title>
+	<link rel="stylesheet" href="css/bootstrap-grid.css" type="text/css">
+	<link rel="stylesheet" href="css/styles.css" type="text/css">
+	<link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<style>
+		.project-container {
+			max-width: 1200px;
+			margin: 0 auto;
+			box-shadow: 0 0 30px rgba(0,0,0,0.1);
+		}
+		.full-width-image {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.breadcrumb {
+			padding: 20px;
+			background-color: #ff8bf2;
+			font-family: 'Inknut Antiqua', serif;
+			font-size: 14px;
+			color: rgb(0, 0, 0);
+		}
+		.breadcrumb a {
+			color: rgb(6, 6, 6);
+			text-decoration: none;
+		}
+		.breadcrumb a:hover {
+			text-decoration: underline;
+		}
+		.project-title {
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			font-size: 40pt;
+			font-family: 'Inknut Antiqua', serif;;
+			transform: translate(-50%, -50%);
+			color: rgb(0, 0, 0);
+			text-align: center;
+			text-shadow: 2px 2px 4px rgb(255, 255, 255);
+			
+		}
+		.image-container {
+			position: relative;
+		}
+		
+		/* Slider Styles */
+		.project-slider {
+			position: relative;
+			width: 100%;
+			overflow: hidden;
+		}
+		.slider-container {
+			display: flex;
+			transition: transform 0.5s ease;
+			width: 300%;
+		}
+		.slider-slide {
+			width: 33.33%;
+			flex-shrink: 0;
+		}
+		.slider-slide img {
+			width: 100%;
+			height: 500px;
+			object-fit: cover;
+		}
+		.slider-controls {
+			position: absolute;
+			bottom: 20px;
+			left: 50%;
+			transform: translateX(-50%);
+			display: flex;
+			gap: 10px;
+		}
+		.slider-dot {
+			width: 10px;
+			height: 10px;
+			background-color: rgba(255,255,255,0.5);
+			border-radius: 50%;
+			cursor: pointer;
+			transition: background-color 0.3s;
+		}
+		.slider-dot.active {
+			background-color: white;
+		}
+		
+		/* Slider Checkbox Hack */
+		.slider-toggle {
+			display: none;
+		}
+		#slide1:checked ~ .slider-container {
+			transform: translateX(0);
+		}
+		#slide2:checked ~ .slider-container {
+			transform: translateX(-33.33%);
+		}
+		#slide3:checked ~ .slider-container {
+			transform: translateX(-66.66%);
+		}
+		.card {
+			background: linear-gradient(to right, #ffffff, #dd126d56);
+			border: 1px solid #e7c7a5;
+			padding: 30px;
+			width: 280px;
+			border-radius: 15px;
+			transition: 0.4s;
+			text-align: left;
+			box-shadow: 5px 5px 15px rgba(0,0,0,0.05);
+		}
+
+		.card:hover {
+			transform: translateY(-10px);
+			background: #a91d6a;
+		}
+
+	</style>
+</head>
+
+<body>
+	<nav>
+		<ul>
+			<li><a href="../index.html#contact">contact</a></li>
+			<li>works</li>
+			<li>expertience</li>
+			<li class="empty"></li>
+			<li><a href="profil.html">profil</a></li>
+			<li><a href="https://www.instagram.com/frdahsyri?igsh=MWpsbndlem1jeHFvbg==" target="_blank">instagram</a></li>
+			<li><a href="https://wa.me/082350405342">Contact via WA</a>
+		</ul>
+	</nav>
+
+	<div class="project-container">
+		<div class="image-container">
+			<img src="./img/app-editphoto.jpg" class="full-width-image" alt="Lpm Qalamun">
+			<h1 class="project-title">The Art of Photo Post-Processing<br></h1>
+		</div>
+		<div class="breadcrumb">
+			<a href="../index.html">Home</a> / Beyond the Lens
+		</div>
+		<section class="project" style="padding-top: 50px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2>Photo Editing Skill</h2>
+						<p>Selain fokus di kuliah, saya juga hobi mengedit foto. Saya biasa menggunakan Adobe Lightroom untuk mengatur warna agar fotonya punya mood yang lebih dapat, dan Snapseed untuk merapikan detail-detail kecilnya serta LD untuk menambahkan sinar pencahayaan. Bagi saya, ngedit foto itu cara buat bikin hasil jepretan jadi lebih hidup dan enak dilihat.
+						</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="project" style="background: linear-gradient(to right, #a3a1a1, #aa035f); padding: 50px 0; width: 100%; margin: 0; position: relative; left: 0; right: 0;">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 40px; color: #ffffff; font-family: 'Inknut Antiqua', serif;">
+            Editing Photo With App
+        </h2>
+        
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-number">Lightroom</div>
+                <img src="./img/photo1.jpg" class="card-image" alt="Design 1">
+                <img src="./img/photo2.jpg" class="card-image" alt="Design 1">
+                <div class="card-content">
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-number">Snapseed</div>
+                <img src="./img/foto1.jpg" class="card-image" alt="Design 2">
+                <img src="./img/foto2.jpg" class="card-image" alt="Design 2">
+                <div class="card-content">
+                    <div class="card-number"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                 <div class="card-number"></style>LD</div>
+                <img src="./img/ld1.jpg" class="card-image" alt="Design 3">
+                <img src="./img/ld2.jpg" class="card-image" alt="Design 3">
+                <div class="card-content">
+                    <div class="card-number"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+		<section class="project" style="background: #ffffff; padding: 100px 0 20px 0; color: #000000; margin-bottom: 0;">
+			<div class="container">
+				<div class="row">
+					<div class="col-sm">
+						<h2 style="margin-bottom: 40px; color: #000000; font-family: 'Inknut Antiqua', serif; font-weight: 700;">Behind the Lens: The Art of Enhancing</h2>
+						<p>Bagi saya, kamera hanyalah alat penangkap momen, namun sering kali ia gagal menangkap suasana yang sebenarnya saya rasakan. Itulah mengapa saya memilih untuk mengolah kembali setiap foto melalui <b>Lightroom</b>, <b>Snapseed</b> dan <b>LD</b>.
+						</p>
+
+						<p>Saya mengedit bukan untuk mengubah kenyataan, melainkan untuk mempertegas karakter dan emosi yang ada di dalamnya, memastikan setiap detail terlihat lebih hidup dan cerita di balik foto tersebut tersampaikan dengan pas kepada siapa pun yang melihatnya.
+			            </p>
+
+					</div>
+				</div>
+			</div>
+		</section>
+		
+		<footer id="contact" style="background-color: #ff8bf2; text-align: center; padding: 100px 0; width: 100%; margin: 0; position: relative; left: 0; right: 0;">
+			<h2 style="font-family: 'Inknut Antiqua', serif; font-size: clamp(24px, 5vw, 36px); line-height: 1.3; color: #010101; margin-bottom: 20px;">
+				Interested in<br>learning more?
+    		</h2>
+			
+			<div style="margin-bottom: 50px;">
+				<a href="mailto:firdasari616373@gmail.com" style="font-family: 'Inknut Antiqua', serif; font-size: clamp(18px, 4vw, 28px); color: #000000; text-decoration: none; border-bottom: 2px solid #000000; padding-bottom: 5px; display: inline-block;">
+            		email-me(firdahsyari)⋆. 𐙚 ˚
+        		</a>
+    		</div>
+			
+			<p style="font-size: 13px; color: #000000; letter-spacing: 1px;">
+        		designed & developed by <b>Firdah Syari✌︎㋡i</b>
+    		</p>
+		</footer>
